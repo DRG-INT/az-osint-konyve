@@ -1,0 +1,3 @@
+#set document(title: "Az OSINT könyve, előzék", author: "Lizicska Péter Pál")
+#set page(width: 346mm, height: 246mm, margin: 0mm, fill: rgb("#0f6468"))
+#image("/01_BORITO_ELOZEK/elozek_elso.svg", width: 346mm)

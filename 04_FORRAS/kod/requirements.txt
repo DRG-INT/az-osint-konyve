@@ -1,0 +1,8 @@
+brotli
+fonttools
+numpy
+phunspell
+pillow
+pymupdf
+ruff
+typst
